@@ -109,44 +109,7 @@ emergency shutdown remain essential security requirements
 to be validated before autonomous experimentation.
 
 
-## 🛡️ Security Architecture — Defense in Depth
-
-```mermaid
-flowchart TD
-    A["🖥️ Windows Host<br/>Personal Data and Physical Resources"]
-    B["🛡️ Restricted Host–Guest Access"]
-
-    subgraph LAB["VirtualBox — Isolated Laboratory"]
-        direction TB
-        C["💻 Hacker AI<br/>nftables Firewall"]
-        D["🛡️ Defender AI<br/>nftables Firewall"]
-        E["Dedicated Internal Network<br/>No External Access Intended"]
-        C --- E
-        D --- E
-    end
-
-    A --- B
-    B --- LAB
-    E -.- F["🚫 Internet and Physical Local Network<br/>External Access Blocked"]
-
-    classDef secure fill:#163b25,stroke:#22c55e,color:#ffffff
-    classDef system fill:#161b22,stroke:#8b949e,color:#ffffff
-    classDef blocked fill:#3b1616,stroke:#ef4444,color:#ffffff
-
-    class A,C,D system
-    class B,E secure
-    class F blocked
-```
-
-This architecture illustrates the defense-in-depth approach implemented to protect the Windows host, isolate Linux virtual machines and restrict external network access during controlled cybersecurity experiments.
-
-🔐 **Security Before Automation.**
-
 ---
-
-
-
-
 
 
 ### ⚠️ Security and Privacy
