@@ -131,3 +131,7 @@ Secure • Automate • Observe • Analyze • Improve
 </p>
 
 ---
+
+<p align="center">
+  © 2026 Virginie Lechene
+</p>
