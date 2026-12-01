@@ -1,6 +1,15 @@
 # Parrot-AI-Linux-Part-4
 Hacker AI vs Defender AI — Securing autonomous AI agents through VirtualBox hardening, network isolation, Linux security, defense in depth and controlled cybersecurity experimentation.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-Debian-A81D33">
+  <img src="https://img.shields.io/badge/Linux-Parrot_OS-04B9AA">
+  <img src="https://img.shields.io/badge/Virtualization-VirtualBox-183A9E">
+  <img src="https://img.shields.io/badge/Firewall-nftables-E67E22">
+  <img src="https://img.shields.io/badge/AI_Security-Policy_Engine-8B5CF6">
+  <img src="https://img.shields.io/badge/Security-Defense_in_Depth-238636">
+</p>
+
 
 <h2 align="center">
 🎥 Watch the Video on YouTube 🎥
