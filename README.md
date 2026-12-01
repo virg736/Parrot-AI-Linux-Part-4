@@ -21,3 +21,89 @@ Hacker AI vs Defender AI — Securing autonomous AI agents through VirtualBox ha
 </p>
 
 <hr>
+
+
+
+---
+
+---
+
+<h2 align="center">
+🛡️ VirtualBox Hardening — Security Before Automation
+</h2>
+
+Virtualization alone does not guarantee absolute security.
+
+Autonomous AI agents can misinterpret instructions
+and execute unintended actions, potentially exposing
+host resources, personal data and local systems.
+
+Before automating Hacker AI and Defender AI, I implemented
+multiple security controls to protect my Windows host
+and my Linux virtual machines.
+
+### 🔒 USB Controller Disabled
+
+<p align="center">
+  <img src="virtualbox-usb-disabled.png" width="800">
+</p>
+
+USB passthrough is disabled to prevent virtual machines
+from accessing physical USB devices through VirtualBox.
+
+### 🔒 Shared Folders Disabled
+
+<p align="center">
+  <img src="virtualbox-shared-folders-disabled.png" width="800">
+</p>
+
+No shared folders are configured, reducing the risk
+of unauthorized access to host files.
+
+### 🛡️ Security Measures
+
+- USB controllers disabled.
+- No automatic USB device filters.
+- Shared folders disabled.
+- Shared clipboard disabled.
+- Drag and drop disabled.
+- NAT networking disabled for the isolated lab.
+- No bridged or host-only networking in the lab configuration.
+- Unnecessary network adapters disconnected or unused.
+- Promiscuous mode denied.
+- Dedicated internal network.
+- No external route detected during IPv4 and IPv6 tests.
+- SSH disabled on Debian and Parrot OS.
+- Apache2 disabled on Debian.
+- Custom nftables firewalls.
+- Persistent security configurations.
+- AI Policy Engine and command execution controls.
+
+Restricted agent privileges, action logging and
+emergency shutdown remain essential security requirements
+to be validated before autonomous experimentation.
+
+### ⚠️ Security and Privacy
+
+For security and privacy reasons, only these two
+VirtualBox screenshots are disclosed.
+
+Detailed network configurations, firewall rules
+and sensitive laboratory settings remain confidential.
+
+These protections reduce the attack surface but
+do not guarantee absolute security.
+
+This project is conducted exclusively for educational
+and defensive cybersecurity purposes within my own
+controlled laboratory.
+
+<h3 align="center">
+🔐 Security Must Come Before Automation
+</h3>
+
+<p align="center">
+Secure • Automate • Observe • Analyze • Improve
+</p>
+
+---
