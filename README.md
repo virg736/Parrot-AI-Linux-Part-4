@@ -23,8 +23,23 @@ Hacker AI vs Defender AI — Securing autonomous AI agents through VirtualBox ha
 <hr>
 
 
+### 🎬 Security Preview — Full Video Coming Soon
 
----
+This preview video highlights the importance of
+securing autonomous AI agents before automation.
+
+Before presenting the full confrontation between
+Hacker AI and Defender AI, I wanted to demonstrate
+the importance of VirtualBox hardening, network
+isolation, custom firewalls and defense in depth.
+
+The full video featuring the automated confrontation
+between Hacker AI and Defender AI in my controlled
+cybersecurity laboratory is coming soon.
+
+🔐 Security before automation.
+
+🎬 Stay tuned for the full experiment!
 
 ---
 
