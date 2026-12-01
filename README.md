@@ -108,6 +108,19 @@ Restricted agent privileges, action logging and
 emergency shutdown remain essential security requirements
 to be validated before autonomous experimentation.
 
+
+
+## 🛡️ Security Architecture — Defense in Depth
+
+<p align="center">
+  <img src="./security-architecture.png" alt="Security Architecture — Defense in Depth" width="850">
+</p>
+
+This architecture illustrates the defense-in-depth approach implemented to protect the Windows host, isolate Linux virtual machines and restrict external network access during controlled cybersecurity experiments.
+
+🔐 **Security Before Automation.**
+
+
 ---
 
 ### ⚠️ Security and Privacy
